@@ -1,0 +1,5 @@
+users.txt
+*_diary.txt
+backup_*
+__pycache__/
+*.pyc
